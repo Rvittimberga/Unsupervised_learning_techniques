@@ -5,4 +5,4 @@ This repository contains our codes and final reports for the Computational Linea
 ## 👥 Authors
 
 - **Carlo Coletta** – [@carlocoletta](https://github.com/carlocoletta)
-- **Riccardo Vittimberga** – [@teammateusername](https://github.com/teammateusername)
+- **Riccardo Vittimberga** – [@riccardovittimberga](https://github.com/teammateusername)
